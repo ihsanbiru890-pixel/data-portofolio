@@ -1,0 +1,14 @@
+﻿# Kunci API & kredensial
+.env
+.env.*
+!.env.example
+
+# Data mentah pelanggan / dataset besar
+data/raw/
+
+# Artefak umum Python & Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
